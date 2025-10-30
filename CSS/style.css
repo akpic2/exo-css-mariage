@@ -36,7 +36,7 @@ ul li:hover{
 }
 
 #presentation {
-    background: url(/TP/TP-2/images/married.jpg);
+    background: url(../images/married.jpg);
     padding: 90px ;
     height: 20vh;
     background-repeat: no-repeat;
